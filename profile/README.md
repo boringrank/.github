@@ -1,17 +1,26 @@
-# BoringRank — Backlink Management That Only Counts Real Links
+# BoringRank — White-Hat Backlink Execution, 9-Layer Screening & AI SEO Agent
 
-White-hat directory submission workspace & logged-out backlink verification for indie developers and lean SaaS teams. **No verification bypass. No fake metrics.**
+![29-Site Portfolio Real Backlink Audit](https://raw.githubusercontent.com/boringrank/.github/main/assets/boringrank-29sites-case-study-en.png)
 
-## Free Public Tools (No Login Required)
+> **Try the live interactive workspace (no signup):** [https://boringrank.com/app/setup?demo=foldcheck&lang=en](https://boringrank.com/app/setup?demo=foldcheck&lang=en)  
+> **Explore BoringRank SEO Agent:** [https://boringrank.com/agent?lang=en](https://boringrank.com/agent?lang=en)
 
-- **Free Logged-Out Backlink Checker**: [boringrank.com/backlink-check](https://boringrank.com/backlink-check) — check 1–5 known backlink URLs logged-out for live HTTP 200 status, `noindex` meta/headers, real `<a href>` link, anchor text, and `rel` (`dofollow` / `nofollow` / `ugc` / `sponsored`).
-- **910 Live-Tested Free Directories**: [boringrank.com/directories](https://boringrank.com/directories) — 225 verified `dofollow`, 489 no-login, 293 zero-login & zero-gate, plus 98 regional directories (JP, KR, ES, TW/HK).
-- **Guest Post Pitch Templates**: [boringrank.com/templates/guest-post-pitch](https://boringrank.com/templates/guest-post-pitch)
+## Why We Built BoringRank (Real Data From Our 29 Production Sites)
+Before building BoringRank, we audited **403 backlink submissions** across our own live portfolio of **29 websites** (2026-11-27):
+- Only **49 / 403 (12.2%)** were actually live with HTTP 200 + real HTML `<a>` anchor.
+- **220** were stuck pending, **47** had no logged URL, **16** were dead (`404`/`405`/`403`), and **7** were mislabeled `dofollow` when actually `rel="nofollow ugc"`.
 
-## Why We Built This (Dec 2026 Empirical Audit)
+After building our **9-layer screening + automated HTML re-verification** (2026-12-04 re-check across 363 tracked records), verified live links jumped to **142 live links** (including **43 true verified dofollow**).
 
-- **1,950 public directories audited logged-out**: 43.1% (841) had dead forms, hidden paywalls, or forced reciprocal-badge traps.
-- **10,300 high-authority English pages probed**: 19.5% failed basic HTTP/indexability checks (including 70 hidden `noindex` pages), and only 45.5% of clean live pages passed `dofollow` by default.
-- **42 cloned "DR 38–70" directory sites checked against Tranco top-1M**: 0 / 42 appeared in real-traffic rankings.
+## Core Platform Capabilities
+- **Product Kit & 2,077-Directory Catalog (`/app`)**: 9-layer screening by DR, traffic, domain age, `dofollow`/`nofollow`, deep-link placement, and striking-distance keyword fit.
+- **AI Submission + Human Verification (Fill-then-Pause)**: Auto-fills forms, handles confirmation emails, pauses cleanly for human checks, and runs 4-hour status rechecks.
+- **Long-Term Retention & Traffic Impact**: Automated **1 / 7 / 14 / 30d** retention monitoring (`Live · 200` vs `Lost`) tied directly to **Google Search Console (`GSC 28d`)** clicks and ranking deltas.
+- **Grounded SEO Agent (`/agent`)**: Orchestrates directory selection, 28-day GSC ranking drop diagnostics, and competitor backlink gap audits with human confirmation before execution.
 
-Website: [https://boringrank.com](https://boringrank.com) · Contact: hello@boringrank.com
+![BoringRank Live Workspace](https://raw.githubusercontent.com/boringrank/.github/main/assets/boringrank-app-demo-live.png)
+
+![BoringRank Agent](https://raw.githubusercontent.com/boringrank/.github/main/assets/boringrank-agent-live.png)
+
+## Available in 6 Languages
+[English](https://boringrank.com) · [简体中文](https://boringrank.com/zh) · [繁體中文](https://boringrank.com/zh-tw) · [한국어](https://boringrank.com/ko) · [日本語](https://boringrank.com/ja) · [Español](https://boringrank.com/es)
