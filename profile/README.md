@@ -1,4 +1,14 @@
-# BoringRank — White-Hat Backlink Execution, 9-Layer Screening & AI SEO Agent
+# BoringRank for developers
+
+[Start free](https://boringrank.com/?utm_source=github&utm_medium=social&utm_campaign=w1_launch_profile) · [See the free plan limits](https://boringrank.com/pricing)
+
+## What to do in the first 24 hours after shipping
+
+1. **Submit to relevant directories.** Add your domain, review the listing copy and choose [directories that fit your product](https://boringrank.com/directories/saas). BoringRank fills supported forms and attempts submission. You handle sign-ins, CAPTCHAs and confirmations.
+2. **Find guest post opportunities.** Look for publications that cover the problem you solved. Use a [guest post pitch](https://boringrank.com/templates/guest-post-pitch) to propose a tutorial their readers can reproduce.
+3. **Find social discussions.** Review questions that match your product. Answer with a concrete example and disclose your connection before sharing a link where permitted.
+
+The free plan includes five initial submission attempts per verified domain, then one a day with a monthly cap of 30. Publishers decide what goes live. You can check the public listing later.
 
 > **Try the live interactive workspace (no signup):** [https://boringrank.com/app/setup?demo=foldcheck&lang=en](https://boringrank.com/app/setup?demo=foldcheck&lang=en)  
 > **Explore BoringRank SEO Agent:** [https://boringrank.com/agent?lang=en](https://boringrank.com/agent?lang=en)
